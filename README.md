@@ -1,16 +1,78 @@
-## Hi there 👋
+# Hi, I'm Euphrazier Mutuka 👋
 
-<!--
-**Euphie-Analytics/Euphie-Analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Sales & Business Operations Professional
 
-Here are some ideas to get you started:
+Welcome to my GitHub portfolio!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm building a career in data analytics, combining practical experience in sales, reservations and business operations with a background in Business Information Technology.
+
+Through my professional experience, I've developed an understanding of customer behaviour, booking performance, revenue opportunities and operational efficiency. I'm passionate about using data to uncover insights, understand business challenges and support informed decision-making.
+
+### 🛠️ Technical Skills
+
+- **Excel:** Data cleaning, analysis, PivotTables and interactive dashboards
+- **SQL:** Data querying and business data analysis
+- **Python:** Data manipulation and exploratory data analysis
+- **Power BI:** Data visualisation and business reporting
+- **Tableau:** Data visualisation and dashboard development
+
+### 💼 Business & Professional Experience
+
+My professional background includes:
+
+- **Sales & Reservations:** Managing client accounts, preparing quotations, coordinating bookings and supporting revenue growth.
+- **Customer Relationship Management:** Building client relationships, handling enquiries and supporting customer retention.
+- **Business Operations:** Coordinating reservations, amendments and cancellations while improving operational processes.
+- **Performance Improvement:** Contributing to a reported 30% increase in booking conversions through targeted email marketing and personalised client follow-ups.
+
+I bring a business-oriented approach to data analytics, with an interest in connecting analytical findings to practical business improvements.
+
+### 📊 Featured Data Analytics Projects
+
+#### 1. 2017 Sales Performance & Operational Efficiency Analysis
+
+**Tool:** Microsoft Excel
+
+An end-to-end business analytics project analysing 816 order records to evaluate sales performance, customer contribution, profitability and order fulfilment efficiency.
+
+**Key activities:**
+- Data cleaning and quality checks.
+- Revenue, cost and profit analysis.
+- Customer performance and sales trend analysis.
+- Shipping lead-time analysis.
+- Development of an interactive Excel dashboard.
+- Business recommendations based on analytical findings.
+
+**Key findings:**
+- Total revenue: $2,082,880.
+- Total profit: $1,041,440.
+- Profit margin: 50%.
+- August recorded the highest monthly revenue.
+
+**Project files:** Excel workbook, interactive dashboard and project report.
+
+**Project documentation:** The Excel workbook, interactive dashboard and detailed project report will be available in the project repository.
+
+### 🎓 Education
+
+**Bachelor of Science in Business Information Technology**  
+Dedan Kimathi University of Technology  
+Second Class Upper Division
+
+### 🎯 Career Interests
+
+I'm interested in opportunities in:
+- Data Analytics
+- Business Intelligence
+- Business Analysis
+- Sales Analytics
+- Operations Analytics
+
+### 🤝 Let's Connect
+
+I'm always interested in learning, collaborating and exploring opportunities to apply data analytics to real business challenges.
+
+- Email: euphymtuka94@gmail.com
+- LinkedIn:
+
+
