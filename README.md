@@ -49,8 +49,9 @@ An end-to-end business analytics project analysing 816 order records to evaluate
 - Profit margin: 50%.
 - August recorded the highest monthly revenue.
 
-**Project Files:** [Excel Workbook]| [Interactive Dashboard] | [Project Report]
-**View Full Project:** [2017 Sales Performance & Operational Efficiency Analysis]
+**Project Files:** [Excel Workbook](https://github.com/Euphie-Analytics/2017-sales-performance-analysis) | [Interactive Dashboard](https://github.com/Euphie-Analytics/2017-sales-performance-analysis/blob/main/2017-sales-dashboard.png) | [Project Report](https://github.com/Euphie-Analytics/2017-sales-performance-analysis/blob/main/2017%20Sales%20Performance%20Portfolio%20Report.pdf)
+
+**View Full Project:** [2017 Sales Performance & Operational Efficiency Analysis](https://github.com/YOUR-USERNAME/2017-sales-performance-analysis)
 
 ### 🎓 Education
 
