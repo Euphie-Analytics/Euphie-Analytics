@@ -49,9 +49,8 @@ An end-to-end business analytics project analysing 816 order records to evaluate
 - Profit margin: 50%.
 - August recorded the highest monthly revenue.
 
-**Project files:** Excel workbook, interactive dashboard and project report.
-
-**Project documentation:** The Excel workbook, interactive dashboard and detailed project report will be available in the project repository.
+**Project Files:** [Excel Workbook]| [Interactive Dashboard] | [Project Report]
+**View Full Project:** [2017 Sales Performance & Operational Efficiency Analysis]
 
 ### 🎓 Education
 
